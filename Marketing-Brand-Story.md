@@ -1,4 +1,9 @@
-**Brooklinen**
+### Brain Baby Ideas
+* room spray scent that comes with furniture 
+* furniture photographed with people actually on it (see size/dimensions and sell type of person/lifestyle)
+
+### References
+# Brooklinen
 * has smart narrative
 * How are you able to offer such high quality at a low price?
 By being small and nimble, and selling directly to consumers, we are able to cut out significant costs that don’t necessarily add value to you (wholesales, slotting fees, store overhead, factory operation). We partner with factories already manufacturing this stuff for the big boys and use their excess capacity to cut and design to our specs in smaller batches.
@@ -13,5 +18,4 @@ Our sheets are not made in Brooklyn although we’d love to at some point in the
 
 > Interviewer: How do you position yourself in a market place that is commoditized, a market place where people are like me, that was going into a store and just buy whatever is out there, not really understanding what kind of brands are out there? How do you position yourself as the premium brand that people should, not necessarily go out of their way, but I guess take a risk on and purchase from them for the first time?
 
-### > Rich: What differentiates us from the get-go, for instance, from some of the mattress companies, for example, is that we are a brand. We want to be a lifestyle brand from day one. We didn’t want to be the Brooklinen sheets. We want to be Brooklinen, the brand. This brand stands for a certain lifestyle, a certain quality. You could see it in our photography. Our photo shoots are very real. We use real people that are here from Brooklyn. All are millennials. We shoot them in lofts, here in the city, that have a very certain look. It’s an aspirational lifestyle.
-
+> Rich:  we are a brand. We want to be a lifestyle brand from day one. We didn’t want to be the Brooklinen sheets. We want to be Brooklinen, the brand. This brand stands for a certain lifestyle, a certain quality. You could see it in our photography. Our photo shoots are very real. We use real people that are here from Brooklyn. All are millennials. We shoot them in lofts, here in the city, that have a very certain look. It’s an aspirational lifestyle.
