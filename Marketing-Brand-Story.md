@@ -1,9 +1,9 @@
-### Brain Baby Ideas
+# Brain Baby Ideas
 * room spray scent that comes with furniture 
 * furniture photographed with people actually on it (see size/dimensions and sell type of person/lifestyle)
 
-### References
-# Brooklinen
+# Other Brands Doing/Articulating Well
+### Brooklinen
 * has smart narrative
 * How are you able to offer such high quality at a low price?
 By being small and nimble, and selling directly to consumers, we are able to cut out significant costs that don’t necessarily add value to you (wholesales, slotting fees, store overhead, factory operation). We partner with factories already manufacturing this stuff for the big boys and use their excess capacity to cut and design to our specs in smaller batches.
