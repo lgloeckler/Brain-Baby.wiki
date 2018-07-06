@@ -1,4 +1,5 @@
 # Core Pieces
+* Research shows top purchased items to be living room items -- especially couches and entertainment furniture (e.g. tv stand/consul)
 # Materials
 # Inspiration
 [pinterest page](https://www.pinterest.com/jaqking1/design-chest/)
