@@ -1,6 +1,6 @@
 # Core Pieces
 * Research shows top purchased items to be living room items -- especially couches and entertainment furniture (e.g. tv stand/consul)
-* Core items could therefore be: couch, armchair 2x, tv consult, dining table, dining chairs
+* Core items could therefore be: couch, armchair 2x, tv consul, dining table, dining chairs
 # Materials
 # Inspiration
 [pinterest page](https://www.pinterest.com/jaqking1/design-chest/)
