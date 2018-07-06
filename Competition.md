@@ -28,24 +28,24 @@
 
 # Capsule
 * Overview: Potentially more similar to what we would want to do. Well-designed, work with emerging artists and designers. a few sofas, armschairs, tables, storage items, probably 30 items in total. also sell wall hangings and decorative pieces. 
-* Pricing: not cheap. 400 for an ottoman, 1400 for a sofa. coffee tables around 200. 1300 dresser/storage.
+* Pricing: not cheap but not crazy either. 400 for an ottoman, 1400 for a sofa. coffee tables around 200. 1300 dresser/storage.
 * Products sofa armchairs tables storage blankets pillows wall hangings
 * Notable company features: millennial vibe - championing designers and artists.  
 
 # Hem
-* Overview
-* Pricing
-* Products
-* Notable company features
+* Overview: cool stuff well designed ridiculously priced.
+* Pricing: 1400 for an armchair, 2300 for a sofa, 4000 for a large sofa, 1400 rug, blankets mirrors table accessories curtains pillows etc all cool but overpriced. 
+* Products: sofa, chair, chaise, all in a handful of colors, side table in black light wood and dark wood. rugs lighting and accessories
+* Notable company features: Scandinavian design cool factor 
 
 # Floyd
-* Overview
-* Pricing
-* Products
-* Notable company features
+* Overview: three staple offerings, well designed photos and vibe but SUCH simple ideas.  besides the bed frame seems like you would just choose ikea. 
+* Pricing: 600 dining table, 600 bed frame, 500 desk. 
+* Products: bed, table, desk, side table lots of cool coordinating colors. all extremely simple but not poorly designed. seems overpriced. 
+* Notable company features: cool and simple but not cheap. 
 
 # Kvel
-* Overview
-* Pricing
-* Products
-* Notable company features
+* Overview: wrong vibe somehow but a have one cool affordable armchair. also have weird bucket storage things and hooks and a clock -- strange focus.
+* Pricing: armchair is affordable at 300 ! 
+* Products: chair, hooks, bucket storage, clock
+* Notable company features: really annoying website. 
