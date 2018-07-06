@@ -9,10 +9,10 @@
 * They have the wrong idea. They are all men, and when they say we want our customers to spend their time on things that are meaningful to them they're talking about the fact that a couch should be a non-entity- something you get and never think of again. They are missing that design should be democratized -- millennial like spaces and cultivating identity. This is about bringing them design they can enjoy not a deliverable they can ignore. We don't want to erase or minimize design and home creation we want to celebrate it. 
 
 # Burrow
-* Overview: luxury couch for real life. Say goodbye to long delivery times and astronomical price tags. By re-inventing the luxury couch, we cut out unnecessary shipping time and money. And it’s oh so comfortable.
+* Overview: luxury couch for real life. Say goodbye to long delivery times and astronomical price tags. By re-inventing the luxury couch, we cut out unnecessary shipping time and money. And it’s oh so comfortable. boring design. 
 * Pricing: Armchair 495, loveseat 795, sofa 1095, large sofa 1395.
 * Products: arm chair, love seat, sofa small , sofa large, and ottoman and chaise that can be added. Choose from five (very boring) fabrics, and either dark light or black legs. 
-* Notable company features: free shipping, 30 day trial, can pay immediately or over 3,6, or 12 months, they have showrooms all over the country. usb chargers in sofa, stain resistant fabric, sustainable sourced. 
+* Notable company features: free shipping, 30 day trial, can pay immediately or over 3,6, or 12 months, they have showrooms all over the country. usb chargers in sofa, stain resistant fabric, sustainable sourced. very easily disassembled and assembled. 
 
 # Feather
 * Overview: a lot of cool stuff I could see us wanting but more expensive than we're aiming for. Sell a combination of their own products and others' products from west elm, casper, pottery barn etc. Hundreds of products. Model centers on letting people pay monthly and just rent furniture. can decide they're done and send it back. When a plan is up, renew, swap, buy, or return.
@@ -21,16 +21,16 @@
 * Notable company features: rental furniture 
 
 # Campaign
-* Overview
-* Pricing
-* Products
-* Notable company features
+* Overview: highly durable well made sofas, chairs, and loveseat built to last a lifetime. boring design. 
+* Pricing: loveseat 895, chair 595, sofa 1295. 
+* Products: sofa chair loveseat, 15+ product colors, light or dark wood. also sell decorative pillows.
+* Notable company features: lifetime warranty, 14 day return policy, removable covers so can be easily washed. eco friendly materials. you can buy multiple covers for one sofa. 
 
 # Capsule
-* Overview
-* Pricing
-* Products
-* Notable company features
+* Overview: Potentially more similar to what we would want to do. Well-designed, work with emerging artists and designers. a few sofas, armschairs, tables, storage items, probably 30 items in total. also sell wall hangings and decorative pieces. 
+* Pricing: not cheap. 400 for an ottoman, 1400 for a sofa. coffee tables around 200. 1300 dresser/storage.
+* Products sofa armchairs tables storage blankets pillows wall hangings
+* Notable company features: millennial vibe - championing designers and artists.  
 
 # Hem
 * Overview
