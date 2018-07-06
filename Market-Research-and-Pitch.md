@@ -8,7 +8,8 @@
 * GenXers' average spend: 382 couch, 71 chairs, 56 rug
 * Baby Boomers' average spend:61 couch, 88 chair, 75 rug
 
-* What pieces of furniture are people buying most
+* People are most likely to buy living room furniture - including sofa and entertainment unit as top two items
+* Support for curated page: 57% of all consumers prefer vintage pieces, millennials 62%, GenX 52%, Boomers 53%
 * check out [article 1](https://www.statista.com/topics/1136/us-furniture-retail/), [article 2](https://www.fungglobalretailtech.com/research/deep-dive-us-furniture-market-2016-preference-trends/) and [Article 3](https://www.fungglobalretailtech.com/wp-content/uploads/2017/09/US-Furniture-Market-2017-Stores-Face-Softer-Growth-and-E-Commerce-Competition-September-26-2017.pdf)
 
 # Target Demographic
