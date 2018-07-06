@@ -2,6 +2,7 @@
 * room spray scent that comes with furniture 
 * furniture photographed with people actually on it (see size/dimensions and sell type of person/lifestyle)
 * screws/bolts small pieces for the furniture come in cool case/bag/tote
+* reimagine packaging
 
 # Other Brands Doing/Articulating Well
 ### Brooklinen
