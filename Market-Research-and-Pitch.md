@@ -4,9 +4,7 @@
 * More apartment living, more single-person households: The proportion of the US population that is living in apartments is growing, as is the number of single-person households. Smaller homes and smaller households suggest greater demand for more compact and multifunctional furniture, as well as products offering storage solutions.
 * Cash-strapped millennials are forming households: Millennials are becoming more important as purchasers of furniture. These consumers are likely to look to retailers with strong value credentials and Internet-only retailers whose brands or offerings resonate with them. Millennials currently tend to spend less than older generations on furniture: Indeed, as our previous reports have discussed, millennials tend to be more frugal when shopping for groceries and beauty products, too. In part, this demand for value is because these consumers have not yet reached their peak earnings potential. However, we think this frugality is partly a cohort effect, too: less favorable work compensation, higher student debt and an apparent preference to spend on experiences will likely continue to impact millennials’ retail spending.
 * Furniture price distribution - given the below we need to prove that furniture offerings are mismatched with needs. 
-* Millennial's average spend: 43 couch, 77 chair, 45 rug
-* GenXers' average spend: 382 couch, 71 chairs, 56 rug
-* Baby Boomers' average spend:61 couch, 88 chair, 75 rug
+* Millennial's average spend: 43 couch, 77 chair, 45 rug. GenXers' average spend: 382 couch, 71 chairs, 56 rug. Baby Boomers' average spend:61 couch, 88 chair, 75 rug
 
 * People are most likely to buy living room furniture - including sofa and entertainment unit as top two items
 * Support for curated page: 57% of all consumers prefer vintage pieces, millennials 62%, GenX 52%, Boomers 53%
