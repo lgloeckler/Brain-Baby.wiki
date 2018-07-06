@@ -8,6 +8,8 @@
 
 * They have the wrong idea. They are all men, and when they say we want our customers to spend their time on things that are meaningful to them they're talking about the fact that a couch should be a non-entity- something you get and never think of again. They are missing that design should be democratized -- millennial like spaces and cultivating identity. This is about bringing them design they can enjoy not a deliverable they can ignore. We don't want to erase or minimize design and home creation we want to celebrate it. removing pain/simplifying difficulty vs adding pleasure. 
 
+* Takeaways from the below - some are well designed and some are affordable. but none are really well designed and affordable and marketing themselves in the right way.
+
 # Burrow
 * Overview: luxury couch for real life. Say goodbye to long delivery times and astronomical price tags. By re-inventing the luxury couch, we cut out unnecessary shipping time and money. And it’s oh so comfortable. boring design. 
 * Pricing: Armchair 495, loveseat 795, sofa 1095, large sofa 1395.
