@@ -6,7 +6,7 @@
 
 > We want our customers to spend their time on things that are meaningful to them,” Brad Sewell, of Campaign, tells me, “not sweating a couch up flights of stairs
 
-* They are fools! they are all men, and when they say we want our customers to spend their time on things that are meaningful to them they're talking about the fact that a couch should be a non-entity- something you get and never think of again. They are missing that design should be democratized -- millennial like spaces and cultivating identity. This is about bringing them design they can enjoy not a deliverable they can ignore. 
+* They have the wrong idea. They are all men, and when they say we want our customers to spend their time on things that are meaningful to them they're talking about the fact that a couch should be a non-entity- something you get and never think of again. They are missing that design should be democratized -- millennial like spaces and cultivating identity. This is about bringing them design they can enjoy not a deliverable they can ignore. We don't want to erase or minimize design and home creation we want to celebrate it. 
 
 # Burrow
 * Overview
