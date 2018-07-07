@@ -6,8 +6,7 @@ A good elevator pitch conveys a few things quickly: the problem you solve, the s
 You will use your elevator pitch often — in introduction emails, in presentations, and yes, actually in elevators during chance meetings. Keep rehearsing it and keep it short. It will inevitably prove very useful.
 
 “If you’re constructing a way to present your story, you should be aware that most investors have small attention spans. They may be late to the meeting, they may be reading other stuff on their iPhone. So you want to organize your information in a way that allows them to process it more efficiently.”
-Dave McClure - Pitch
-Founder / 500 Startups
+
 # Pitch Deck
 Your pitch deck is your business plan translated into slides, typically in a PowerPoint document.
 
