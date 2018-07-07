@@ -23,9 +23,16 @@ The executive summary tends to distill each key area of your business plan down 
 
 There are two schools of thought on the executive summary. One suggests that you should write your entire business plan and then summarize it in your executive summary. This makes obvious sense, however it overlooks the fact that many people start companies without writing an entire business plan.
 
-The alternative, then, is to try to summarize all the key points of your business clearly in a few pages, using a standard business plan as your guide.
+The alternative, then, is to try to summarize all the key points of your business clearly in a few pages, using a standard business plan as your guide. Whichever path you choose, the executive summary will be helpful to have on hand for those investors that want a slightly more detailed narrative behind your elevator pitch.
 
-Whichever path you choose, the executive summary will be helpful to have on hand for those investors that want a slightly more detailed narrative behind your elevator pitch.
+Include:
+* Executive Summary
+* Business Description
+* Market Analysis
+* Organization Management
+* Sales Strategies
+* Funding Requirement
+* Financial Projections
 
 # Business Plan
 It may seem as though entrepreneurs must prepare a business plan before approaching investors, but in reality few do.
