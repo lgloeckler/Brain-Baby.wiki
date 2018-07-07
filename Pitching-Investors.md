@@ -71,5 +71,4 @@ Cash Flow. The value of this information tends to vary with the type of business
 
 You may be asked for additional information such as a balance sheet, pro-forma income statement (a fancy word to mean “projected” revenue and expenses) and others. As long as you’re communicating the three main tenets of the business — revenue, expenses and cash flow — you should be in good shape here.
 
-# Summary
-It is possible to start your capital raising without all of these documents in place — it’s just not as advisable. The documents require you to do a lot of homework and preparation, which is exactly the kind of exercise you need to go through in order to become more fundable as a company.
+For more info see this [article](https://www.fundable.com/learn/resources/guides/investor-guide)
